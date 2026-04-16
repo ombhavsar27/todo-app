@@ -4,8 +4,11 @@
   "description": "A simple and elegant todo list application",
   "main": "index.html",
   "scripts": {
-    "start": "open index.html",
+    "start": "serve . -l $PORT",
     "dev": "python3 -m http.server 8000"
+  },
+  "dependencies": {
+    "serve": "^14.1.2"
   },
   "keywords": [
     "todo",
